@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.swiftpm/
+.env
+*.log
+
+# Local planning and handoff artifacts
+Product-Spec.md
+Product-Spec-CHANGELOG.md
+Design-Brief.md
+DEV-PLAN.md
+HANDOFF.md
+FIGMA-DESIGN-STATE.json
